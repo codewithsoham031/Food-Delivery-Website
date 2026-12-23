@@ -19,26 +19,27 @@ This is a responsive Food Delivery Website developed using HTML, CSS and JavaScr
 
 ## 📁 Project Structure
 
-Food-Delivery-Website
-
-  1.index.html
-  2.style.css
-  3.main.js
-
-  4.images
-     * burger.png
-     * chicken-roll.png
-     * lasagna.png
-
-  5.screenshots
-     * Homepage.png
-     * Cart.png
-     * Menu.png
-     * Menu 2.png
-     * Reviews.png
-  
-  6.README.md
-
+```text
+Food-Delivery-Website/
+│
+├── index.html
+├── style.css
+├── main.js
+│
+├── images/
+│   ├── burger.png
+│   ├── chicken-roll.png
+│   └── lasagna.png
+│
+├── screenshots/
+│   ├── Homepage.png
+│   ├── Cart.png
+│   ├── Menu.png
+│   ├── Menu 2.png
+│   └── Reviews.png
+│
+└── README.md
+```
 
 ## 🚀 How to Run
 1. Download or clone this repository.
