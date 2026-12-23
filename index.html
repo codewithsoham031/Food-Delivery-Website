@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Delivery</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+
+<body>
+
+    <!-- HEADER SECTION -->
+
+    <header>
+        <nav class="navbar flex wrapper">
+
+            <a href="#" class="logo">Foodie.</a>
+
+            <ul class="navlist flex1" id="navlist">
+                <li><a href="#">Home</a></li>
+                <li><a href="#popular">Menu</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contacts</a></li>
+            </ul>
+
+            <div class="desktop_action gap-1">
+
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <a href="#" class="btn">
+                    Sign In
+                    &nbsp;
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section>
+
+            <div class="hero-section flex wrapper">
+
+                <div class="content">
+
+                    <h1>
+                        Enjoy Your <br>
+                        Delicious <span>Food</span>
+                    </h1>
+
+                    <p class="hero-para">
+                        We will fill Your tummy with delicious food
+                        with fast delivery.
+                    </p>
+
+                    <div class="flex2">
+
+                        <a href="#popular" class="btn">Order Now</a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="img-container">
+                    <img src="images/delivery-boy.png" alt="Food delivery boy">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICE SECTION -->
+
+        <section class="service-section" id="service">
+
+            <div class="service-heading wrapper">
+
+                <span>OUR SERVICE</span>
+
+                <h1>How Does It Work?</h1>
+
+            </div>
+
+            <div class="service-container wrapper">
+
+                <div class="service-box">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+
+                        <i class="fa-solid fa-burger burger-icon"></i>
+
+                    </div>
+
+                    <h2>Easy To Order</h2>
+
+                    <p>
+                        You only need a few steps in ordering food.
+                    </p>
+
+                </div>
+
+
+                <div class="service-box">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-motorcycle"></i>
+
+                    </div>
+
+                    <h2>Fast Delivery</h2>
+
+                    <p>
+                        Delivery that is always on time even faster.
+                    </p>
+
+                </div>
+
+
+                <div class="service-box">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-award"></i>
+
+                    </div>
+
+                    <h2>Best Quality</h2>
+
+                    <p>
+                        Not only fast for us, quality is also number one.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- FOOD MENU SECTION -->
+
+        <section class="service-section" id="popular">
+
+            <div class="service-heading wrapper">
+
+                <span>OUR MENU</span>
+                <h1>The Most Popular</h1>
+            </div>
+
+            <div class="food-container wrapper">
+
+                <!------- CARD 1 -------->
+
+                <div class="food-card">
+                    <img src="images/burger.png" alt="Double Beef Burger">
+                    <h2>Double Beef Burger</h2>
+                    <p class="price">₹ 200</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!--------- CARD 2 ----------->
+
+                <div class="food-card">
+                    <img src="images/pizza.png" alt="Veggie Pizza">
+                    <h2>Veggie Pizza</h2>
+                    <p class="price">₹ 300</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!---------- - CARD 3 --------- -->
+
+                <div class="food-card">
+
+                    <img src="images/fried-chicken.png" alt="Fried Chicken">
+                    <h2>Fried Chicken</h2>
+                    <p class="price">₹ 500</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!---------- - CARD 4 --------- -->
+
+                <div class="food-card">
+
+                    <img src="images/chicken-roll.png" alt="Chicken Roll">
+                    <h2>Chicken Roll</h2>
+                    <p class="price">₹ 650</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!-- CARD 5 -->
+
+                <div class="food-card">
+                    <img src="images/sandwich.png" alt="Sub Sandwich">
+                    <h2>Sub Sandwich</h2>
+                    <p class="price">₹ 450</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!---------  CARD 6 --------->
+
+                <div class="food-card">
+                    <img src="images/lasagna.png" alt="Chicken Lasagna">
+                    <h2>Chicken Lasagna</h2>
+                    <p class="price">₹ 600</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!----------- CARD 7 ----------->
+
+                <div class="food-card">
+                    <img src="images/spaghetti.png" alt="Italian Spaghetti">
+                    <h2>Italian Spaghetti</h2>
+                    <p class="price">₹ 500</p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <!----------- CARD 8 ----------->
+
+                <div class="food-card">
+                    <img src="images/spring-roll.png" alt="Spring Roll">
+                    <h2>Spring Roll</h2>
+                    <p class="price">₹ 350</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- REVIEW SECTION -->
+
+        <section id="about">
+
+            <div class="review-section wrapper">
+
+                <div class="image-container">
+
+                    <img src="images/delivery-boy-with-phone.png" alt="Delivery boy using phone">
+
+                </div>
+
+
+                <div class="content1">
+
+                    <h5>OUR REVIEWS</h5>
+
+                    <h2>What They Say?</h2>
+
+
+                    <div class="review-content">
+
+                        <img src="images/profile1.jpeg" alt="Customer profile">
+
+                        <div class="customer-info">
+
+                            <h3>Guy Hawkins</h3>
+                            <p>★★★★</p>
+
+                        </div>
+                    </div>
+
+
+                    <p class="review-para">
+
+                        Foodie is the best. Besides the many delicious meals,
+                        the service is also very good, especially very fast
+                        delivery. I highly recommend Foodie to you.
+
+                    </p>
+
+
+                    <div class="review-buttons">
+
+                        <button class="prev-btn" aria-label="Previous review">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+
+                        <button class="next-btn" aria-label="Next review">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- APPLICATION SECTION -->
+
+        <section>
+
+            <div class="application wrapper">
+
+                <div class="app-container flex">
+
+                    <div class="mobile-app">
+
+                        <img src="images/mobile-app.png" alt="Foodie mobile application">
+
+                    </div>
+
+
+                    <div class="app-content">
+
+                        <h2>Our Application</h2>
+
+                        <h1>Simple Way To Order Your Food</h1>
+
+                        <p class="para2">
+                            Discover food wherever and whenever
+                            and get your food delivery quickly.
+                        </p>
+
+                        <a href="#" class="btn">Get the App</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER SECTION -->
+
+        <section id="contact">
+
+            <div class="food-container1 wrapper">
+
+                <div class="food-content flex">
+
+
+                    <!-- FOOTER LOGO -->
+
+                    <div class="foodie">
+
+                        <a href="#" class="logo1">Foodie.</a>
+
+                        <p>
+                            We will fill your tummy
+                            with delicious food with fast delivery.
+                        </p>
+
+
+                        <div class="links">
+
+                            <a href="#" class="social-icon">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+
+                            <a href="#" class="social-icon">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+
+                            <a href="#" class="social-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="#" class="social-icon">
+                                <i class="fa-brands fa-google-plus-g"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OUR MENU -->
+
+                    <div class="footer-box">
+
+                        <h3>Our Menu</h3>
+
+                        <ul>
+
+                            <li><a href="#popular">Special</a></li>
+                            <li><a href="#popular">Popular</a></li>
+                            <li><a href="#popular">Categories</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- COMPANY -->
+
+                    <div class="footer-box">
+
+                        <h3>Company</h3>
+
+                        <ul>
+
+                            <li><a href="#about">Why Foodie</a></li>
+                            <li><a href="#about">Partner with us</a></li>
+                            <li><a href="#about">About us</a></li>
+                            <li><a href="#contact">FAQ's</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- SUPPORT -->
+
+                    <div class="footer-box">
+
+                        <h3>Support</h3>
+
+                        <ul>
+
+                            <li><a href="#contact">Account</a></li>
+                            <li><a href="#contact">Support center</a></li>
+                            <li><a href="#contact">Feedback</a></li>
+                            <li><a href="#contact">Contacts</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
