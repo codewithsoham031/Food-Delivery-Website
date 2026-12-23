@@ -18,7 +18,7 @@ This is a responsive Food Delivery Website developed using HTML, CSS and JavaScr
 
 ## 📸 Project Structure
 
-Food-Delivery-Website/
+''' Food-Delivery-Website/
 │
 ├── index.html
 ├── style.css
@@ -33,7 +33,8 @@ Food-Delivery-Website/
 │   └── Menu.png 
 │   └── Menu 2.png
 ├
-└── README.md
+└── README.md 
+'''
 
 ## 🚀 How to Run
 1. Download or clone this repository.
