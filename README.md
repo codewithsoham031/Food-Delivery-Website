@@ -25,12 +25,12 @@ Food-Delivery-Website
   2.style.css
   3.main.js
 
-  4.images/
+  4.images
      * burger.png
      * chicken-roll.png
      * lasagna.png
 
-  5.screenshots/
+  5.screenshots
      * Homepage.png
      * Cart.png
      * Menu.png
